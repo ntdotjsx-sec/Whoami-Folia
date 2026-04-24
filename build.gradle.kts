@@ -3,9 +3,9 @@ plugins {
     id("io.github.goooler.shadow") version "8.1.8"
 }
 
-group = "dev.hidenametag"
+group = "dev.whoami"
 version = "1.0.0"
-description = "Folia-compatible HideNameTag plugin for Minecraft 1.21 — hold Alt to inspect nearby players"
+description = "Folia-compatible WhoamI plugin for Minecraft 1.21 — hold Alt to inspect nearby players"
 
 java {
     toolchain.languageVersion = JavaLanguageVersion.of(21)

@@ -5,4 +5,4 @@ pluginManagement {
     }
 }
 
-rootProject.name = "HideNameTag"
+rootProject.name = "WhoamI"
