@@ -1,0 +1,28 @@
+# HideNameTag Configuration
+# Hold Alt (SPRINT key released while sneaking / client sends Player Action: START_SNEAKING)
+# Actually uses the left-alt via async packet listener pattern — we detect via PlayerToggleSprintEvent
+# combined with PlayerMoveEvent ray-trace approach.
+# Max distance (in blocks) to scan for nearby players
+scan-radius: 10.0
+
+# How often (in ticks) to refresh the display while Alt is held
+# Lower = smoother but heavier. Folia-safe repeating task.
+refresh-ticks: 2
+
+# Text displayed above the info panel (supports PlaceholderAPI)
+# Use %player_name% for the target player's name
+display-name-format: "&b%player_name%"
+
+# Whether to show the player's custom display name or real username
+use-display-name: true
+
+# Glow color for the border outline (requires scoreboard team trick)
+# Options: BLACK, DARK_BLUE, DARK_GREEN, DARK_AQUA, DARK_RED, DARK_PURPLE,
+#          GOLD, GRAY, DARK_GRAY, BLUE, GREEN, AQUA, RED, LIGHT_PURPLE, YELLOW, WHITE
+glow-color: AQUA
+
+# Duration (ms) before glow is forcibly removed if Alt-release is missed
+glow-timeout-ms: 5000
+
+# Debug mode — logs extra info to console
+debug: false
